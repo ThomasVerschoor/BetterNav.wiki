@@ -18,6 +18,6 @@ Welcome to the Betternav_plugin wiki!
 
 **/navplayer <player>** starts navigation to player
 
-**/stop** stops navigation
+**/stopnav** stops navigation
 
 
