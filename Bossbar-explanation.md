@@ -9,7 +9,11 @@ The mode of the bossbar can be set easily in the config file. Here we have the p
 ![Bossbar mode 1](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode1.gif?raw=true)
 
 # Bossbar Mode 2
+
+This mode gives an indication on how "correct" your direction is
+
 ![Bossbar mode 2](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode2.gif?raw=true)
 
 # Bossbar mode 3
+Last but not least, we have a third mode:
 ![Bossbar mode 3](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode3_new.gif?raw=true)
