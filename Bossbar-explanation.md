@@ -16,4 +16,5 @@ This mode gives an indication on how "correct" your direction is
 
 # Bossbar mode 3
 Last but not least, we have a third mode:
+
 ![Bossbar mode 3](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode3_new.gif?raw=true)
