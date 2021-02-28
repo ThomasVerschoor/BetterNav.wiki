@@ -6,4 +6,10 @@ We provide you some different methods to make you navigate to your location or p
 
 The mode of the bossbar can be set easily in the config file. Here we have the parameter mode which is initially set to 1. This gives the following working principle to make you navigate:
 
-![Bossbar mode 1](https://github.com/ThomasVerschoor/Betternav_plugin/blob/main/visuals/navplayer_gif2.gif?raw=true)
+![Bossbar mode 1](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode1.gif?raw=true)
+
+# Bossbar Mode 2
+![Bossbar mode 2](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode2.gif?raw=true)
+
+# Bossbar mode 3
+![Bossbar mode 3](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode3.gif?raw=true)
