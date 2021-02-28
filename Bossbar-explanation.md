@@ -12,4 +12,4 @@ The mode of the bossbar can be set easily in the config file. Here we have the p
 ![Bossbar mode 2](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode2.gif?raw=true)
 
 # Bossbar mode 3
-![Bossbar mode 3](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode3.gif?raw=true)
+![Bossbar mode 3](https://github.com/ThomasVerschoor/BetterNav/blob/main/visuals/bossbar_mode3_new.gif?raw=true)
